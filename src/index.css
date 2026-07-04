@@ -1,0 +1,33 @@
+:root {
+  --blue: #2563eb;
+  --orange: #f97316;
+  --green: #16a34a;
+  --bg: #f8fafc;
+  --ink: #1f2937;
+  --line: #cbd5e1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+h1 {
+  font-size: 40px;
+  text-align: center;
+  margin: 0 0 8px;
+}
